@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descarte Certo</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body class="site-body">
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+               <img src="img/Logo de reciclagem Descarte Certo.png" alt="Descarte Certo">
+            </div>
+
+            <nav class="nav">
+                <a href="#inicio">Início</a>
+                <a href="#mapa">Mapa</a>
+                <a href="#educacao">Educação</a>
+                <a href="#contato">Contato</a>
+                <a href="#vendas">Vendas</a>
+            </nav>
+
+            <button class="logout-btn" onclick="logout()">Sair</button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Descubra onde descartar seu lixo corretamente</h1>
+            <p>Digite o item e encontre o local ideal para descarte</p>
+
+            <form id="searchForm" class="search-form">
+                <input
+                    id="searchInput"
+                    type="text"
+                    placeholder="Ex: pilha, óleo, eletrônico..."
+                />
+                <button type="submit">Buscar</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features">
+        <div class="container cards">
+            <div class="card">
+                <h3>Localização</h3>
+                <p>Encontre pontos de coleta perto de você.</p>
+            </div>
+
+            <div class="card">
+                <h3>Reciclagem</h3>
+                <p>Saiba exatamente como descartar cada item.</p>
+            </div>
+
+            <div class="card">
+                <h3>Avaliações</h3>
+                <p>Veja a qualidade dos pontos de coleta.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESULTADOS -->
+    <section id="resultados" class="results-section">
+        <div class="container">
+            <h2>Resultados da busca</h2>
+            <div id="resultadoBusca" class="results-box">
+                <p>Os resultados aparecerão aqui após a busca.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAPA -->
+    <section id="mapa" class="map-section">
+        <div class="container">
+            <h2>Mapa de coleta</h2>
+            <div id="map"></div>
+        </div>
+    </section>
+
+    <!-- EDUCAÇÃO -->
+    <section id="educacao" class="info-section">
+        <div class="container">
+            <h2>Educação Ambiental</h2>
+            <p>
+                Aprenda a separar resíduos corretamente e encontre o destino ideal
+                para materiais recicláveis, eletrônicos, óleo, pilhas e muito mais.
+            </p>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="info-section">
+        <div class="container">
+            <h2>Contato</h2>
+            <p>Email: contato@descartecerto.com</p>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+
+    <!-- API MAPS -->
+    <script async
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBQX727nVVM-V5hebntGFTcYwFynhEVUt4&callback=initMap">
+    </script>
+    <!-- SEÇÃO DE CHAT -->
+    <section id="vendas" class="chat-secion">
+        <div class="conteiner">
+            <h2>Chat de Vendas</h2>
+                    <p class="chat-subtitle">Converse sobre compra e venda de materiais recicláveis.</p>
+
+        <div class="chat-box">
+            <div id="chatMessages" class="chat-messages">
+                <div class="message bot">
+                    <strong>Assistente de Vendas:</strong> Olá! Informe o material que deseja vender ou comprar.
+                </div>
+            </div>
+
+            <form id="chatForm" class="chat-form">
+                <input
+                    type="text"
+                    id="chatInput"
+                    placeholder="Digite sua mensagem..."
+                    autocomplete="off"
+                />
+                <button type="submit">Enviar</button>
+            </form>
+
+        </div>
+    </section>
+</body>
+</html>
